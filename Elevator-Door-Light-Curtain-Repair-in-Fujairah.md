@@ -9,5 +9,6 @@ Timely maintenance can help detect potential faults before they cause major oper
 A properly functioning light curtain plays an important role in elevator door safety. Professional inspection and timely repairs can help address sensor problems and support dependable performance.
 
 For elevator service enquiries in Fujairah, contact Karsar Elevator & Escalator LLC.
+
 Phone: +971 55 946 0194
 Email: [karsarliftsescalators@gmail.com](mailto:karsarliftsescalators@gmail.com)
