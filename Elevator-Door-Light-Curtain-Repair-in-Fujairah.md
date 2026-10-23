@@ -11,4 +11,5 @@ A properly functioning light curtain plays an important role in elevator door sa
 For elevator service enquiries in Fujairah, contact Karsar Elevator & Escalator LLC.
 
 Phone: +971 55 946 0194
+
 Email: [karsarliftsescalators@gmail.com](mailto:karsarliftsescalators@gmail.com)
